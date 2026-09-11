@@ -93,7 +93,7 @@
 
   // Reveal on scroll
   const targets = document.querySelectorAll(
-    '.adv, .srv, .step, .audience-card, .faq__item, .form, .hero__card'
+    '.adv, .srv, .step, .object, .audience-card, .faq__item, .form, .hero__card'
   );
   targets.forEach(el => el.classList.add('reveal'));
   const io = new IntersectionObserver(entries => {

@@ -140,7 +140,9 @@ section { padding: 96px 0; }
   background: linear-gradient(135deg, var(--clr-accent), var(--clr-accent-dark));
   color: #fff; display: flex; align-items: center; justify-content: center;
   font-family: var(--ff-head); font-size: 20px; flex-shrink: 0;
+  overflow: hidden;
 }
+.hero__avatar img { width: 100%; height: 100%; object-fit: cover; }
 .hero__card-top strong { display: block; font-size: 15.5px; }
 .hero__card-top span { font-size: 13px; color: var(--clr-text-soft); }
 .hero__list li { display: flex; gap: 12px; padding: 12px 0; border-top: 1px solid var(--clr-line); font-size: 14.5px; }
@@ -207,6 +209,22 @@ section { padding: 96px 0; }
 }
 .step h3 { font-size: 16.5px; }
 .step p { font-size: 13.5px; color: var(--clr-text-soft); margin: 0; }
+
+/* ===== Portfolio (объекты) ===== */
+.portfolio-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.object {
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--clr-line);
+  opacity: 0; transform: translateY(18px); transition: 0.6s ease;
+}
+.object.is-visible { opacity: 1; transform: none; }
+.object__img {
+  height: 260px;
+  background-color: var(--clr-accent-soft);
+  background-size: cover;
+  background-position: center;
+}
 
 /* ===== Audience (кому подходит) ===== */
 .audience { background: var(--clr-bg-alt); }
@@ -333,6 +351,7 @@ section { padding: 96px 0; }
   .srv-grid { grid-template-columns: 1fr; }
   .steps { grid-template-columns: repeat(3, 1fr); }
   .audience-grid { grid-template-columns: repeat(2, 1fr); }
+  .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
   .contact-grid { grid-template-columns: 1fr; }
   .footer__grid { grid-template-columns: 1fr 1fr; }
 }
@@ -343,7 +362,7 @@ section { padding: 96px 0; }
 }
 @media (max-width: 680px) {
   section { padding: 64px 0; }
-  .adv-grid, .audience-grid { grid-template-columns: 1fr; }
+  .adv-grid, .audience-grid, .portfolio-grid { grid-template-columns: 1fr; }
   .steps { grid-template-columns: 1fr 1fr; }
   .price-table { display: block; overflow-x: auto; }
   .footer__grid { grid-template-columns: 1fr; }
