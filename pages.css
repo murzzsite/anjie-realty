@@ -1,0 +1,200 @@
+/* Калькулятор ипотеки + SEO-страницы. Стили на токенах из styles.css */
+
+/* ===== Калькулятор ===== */
+.mcalc-section { background: var(--clr-bg); }
+.mcalc {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 28px;
+  align-items: stretch;
+  max-width: 1040px;
+  margin: 0 auto;
+}
+.mcalc__inputs {
+  background: var(--clr-surface);
+  border: 1px solid var(--clr-line);
+  border-radius: 20px;
+  padding: 34px;
+  min-width: 0;
+}
+.mcalc__row { margin-bottom: 22px; }
+.mcalc__row:last-child { margin-bottom: 0; }
+.mcalc__label {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 13.5px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.mcalc__label small { font-weight: 500; color: var(--clr-text-soft); font-size: 12.5px; text-align: right; }
+.mcalc__field { position: relative; display: flex; gap: 8px; }
+.mcalc__field input[type="text"] {
+  width: 100%;
+  min-width: 0;
+  padding: 13px 44px 13px 16px;
+  border-radius: 10px;
+  border: 1.5px solid var(--clr-line);
+  font-family: var(--ff-head);
+  font-weight: 700;
+  font-size: 17px;
+  background: var(--clr-bg);
+  color: var(--clr-text);
+}
+.mcalc__field input[type="text"]:focus { outline: none; border-color: var(--clr-gold); }
+.mcalc__unit {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--clr-text-soft);
+  font-weight: 600;
+  pointer-events: none;
+}
+.mcalc__field--toggle .mcalc__unit { right: 112px; }
+.mcalc__toggle {
+  display: flex;
+  flex-shrink: 0;
+  border: 1.5px solid var(--clr-line);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--clr-bg);
+}
+.mcalc__toggle button {
+  border: 0;
+  background: transparent;
+  padding: 0 14px;
+  min-width: 46px;
+  font-family: var(--ff-body);
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--clr-text-soft);
+  cursor: pointer;
+}
+.mcalc__toggle button.is-active { background: var(--clr-accent); color: #fff; }
+.mcalc input[type="range"] {
+  width: 100%;
+  margin: 12px 0 0;
+  accent-color: var(--clr-gold);
+}
+.mcalc__hint { font-size: 12.5px; color: var(--clr-text-soft); margin: 6px 0 0; }
+.mcalc__result {
+  background: var(--clr-accent-dark);
+  color: #d9deea;
+  border-radius: 20px;
+  padding: 34px;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.mcalc__result-label { font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #96a0bd; font-weight: 700; }
+.mcalc__pay {
+  font-family: var(--ff-head);
+  font-size: clamp(34px, 4vw, 46px);
+  font-weight: 800;
+  color: var(--clr-gold);
+  line-height: 1.1;
+  margin: 8px 0 22px;
+  overflow-wrap: anywhere;
+}
+.mcalc__lines { border-top: 1px solid #263252; margin-bottom: 22px; }
+.mcalc__lines div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #263252;
+  font-size: 14.5px;
+}
+.mcalc__lines b { color: #fff; white-space: nowrap; }
+.mcalc__warn { color: #f3c98b; font-size: 13.5px; min-height: 0; margin: 0 0 14px; }
+.mcalc__warn:empty { display: none; }
+.mcalc__result .btn { margin-top: auto; white-space: normal; text-align: center; background: var(--clr-gold); color: var(--clr-accent-dark); box-shadow: none; }
+.mcalc__result .btn:hover { background: #c9a552; }
+.mcalc__note { font-size: 12.5px; color: #8a92ac; margin: 14px 0 0; }
+
+/* ===== Страницы-статьи ===== */
+.crumbs { font-size: 13.5px; color: var(--clr-text-soft); padding-top: 28px; }
+.crumbs ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.crumbs li + li::before { content: "/"; margin-right: 6px; color: var(--clr-line); }
+.crumbs a { color: var(--clr-accent); font-weight: 600; }
+.page-hero { padding: 28px 0 48px; }
+.page-hero h1 { font-size: clamp(30px, 4.2vw, 48px); max-width: 900px; }
+.page-hero__lead { font-size: 18px; color: var(--clr-text-soft); max-width: 760px; }
+.page-hero .hero__cta { margin: 26px 0 0; }
+.article { padding: 0 0 72px; }
+.article__body { max-width: 780px; }
+.article__body h2 { font-size: clamp(24px, 2.8vw, 30px); margin-top: 44px; }
+.article__body h3 { font-size: 19px; margin-top: 28px; }
+.article__body p, .article__body li { font-size: 16.5px; }
+.article__body ul, .article__body ol { margin: 0 0 18px; padding-left: 22px; }
+.article__body ul { list-style: disc; }
+.article__body ol { list-style: decimal; }
+.article__body li { margin-bottom: 8px; }
+.article__body li::marker { color: var(--clr-gold); font-weight: 700; }
+.article__body a { color: var(--clr-accent); font-weight: 600; text-decoration: underline; text-decoration-color: var(--clr-gold); text-underline-offset: 3px; }
+.note-box {
+  background: var(--clr-gold-soft);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin: 26px 0;
+  font-size: 15.5px;
+}
+.note-box p:last-child { margin: 0; }
+.cta-box {
+  background: var(--clr-accent-dark);
+  color: #d9deea;
+  border-radius: 20px;
+  padding: 36px;
+  margin: 44px 0 0;
+}
+.cta-box h2 { color: #fff; margin-top: 0 !important; }
+.cta-box p { color: #b6bcd1; }
+.cta-box .btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+.cta-box .btn--primary { background: var(--clr-gold); color: var(--clr-accent-dark); }
+.cta-box .btn--outline { color: #fff; border-color: #3a4768; }
+.cta-box .btn--outline:hover { color: var(--clr-gold); border-color: var(--clr-gold); }
+.related { margin-top: 48px; }
+.related h2 { margin-top: 0 !important; }
+.related-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.related-grid a {
+  display: block;
+  background: var(--clr-surface);
+  border: 1px solid var(--clr-line);
+  border-radius: 14px;
+  padding: 18px 20px;
+  font-weight: 700;
+  font-family: var(--ff-head);
+  text-decoration: none !important;
+  color: var(--clr-text) !important;
+  transition: border-color 0.2s;
+}
+.related-grid a:hover { border-color: var(--clr-gold); }
+.related-grid a span { display: block; font-family: var(--ff-body); font-weight: 500; font-size: 14px; color: var(--clr-text-soft); margin-top: 4px; }
+.article .faq { margin: 0; max-width: none; }
+.article .faq__item p { font-size: 15px; }
+
+/* Подвал: 4 колонки */
+.footer__grid--4 { grid-template-columns: 1.3fr 1fr 1fr 1fr; }
+
+@media (max-width: 1100px) {
+  .footer__grid--4 { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 860px) {
+  .mcalc { grid-template-columns: 1fr; }
+}
+@media (max-width: 680px) {
+  .footer__grid--4 { grid-template-columns: 1fr; }
+  .related-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .mcalc__inputs, .mcalc__result { padding: 24px 20px; }
+  .mcalc__label { flex-direction: column; align-items: flex-start; gap: 2px; }
+  .mcalc__label small { text-align: left; }
+  .cta-box { padding: 28px 22px; }
+  .cta-box .btn { width: 100%; white-space: normal; text-align: center; }
+  .page-hero .hero__cta .btn { width: 100%; }
+  .hero__cta .btn { white-space: normal; text-align: center; }
+}
+.page-hero .hero__cta { justify-content: flex-start; }
