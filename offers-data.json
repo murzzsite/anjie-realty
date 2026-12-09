@@ -1,0 +1,12 @@
+{
+  "_readme": "Заполняется ТОЛЬКО цифрами клиента (Анжела). Пока ready=false, на боевой сайт ничего не попадает: собирается закрытая страница offers-preview.html. Чтобы выпустить: заполнить items (название ЖК, цена от в рублях числом, ставка в процентах числом, планировка, фото в порядке раздела Объекты), указать updated (ГГГГ-ММ-ДД), поставить ready=true и выполнить: node .offers-kit/build.mjs && node .blog-kit/build.mjs. Взнос и срок для расчёта платежа: downPct и termYears (по умолчанию как в калькуляторе: 20 и 30).",
+  "ready": false,
+  "updated": "",
+  "downPct": 20,
+  "termYears": 30,
+  "items": [
+    { "name": "Название ЖК 1", "district": "", "priceFrom": 0, "layout": "", "rate": 0, "image": "img/object1.jpg" },
+    { "name": "Название ЖК 2", "district": "", "priceFrom": 0, "layout": "", "rate": 0, "image": "img/object2.jpg" },
+    { "name": "Название ЖК 3", "district": "", "priceFrom": 0, "layout": "", "rate": 0, "image": "img/object3.jpg" }
+  ]
+}

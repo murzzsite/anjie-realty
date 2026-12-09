@@ -1,0 +1,43 @@
+{
+  "siteName": "Анжела",
+  "siteUrl": "https://murzzsite.github.io/anjie-realty",
+  "lang": "ru",
+  "repo": "murzzsite/anjie-realty",
+  "ref": "H2GTSQLKGC",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Статьи о покупке новостройки в Новосибирске: как выбрать застройщика, на что смотреть в документах, как работают ипотека и эскроу-счета",
+  "homeTitle": "Полезные статьи о покупке новостройки",
+  "author": {
+    "name": "Анжела",
+    "jobTitle": "Брокер по новостройкам",
+    "type": "Person"
+  },
+  "ctaTitle": "Нужна помощь с подбором новостройки?",
+  "ctaText": "Подбор и сопровождение сделки для покупателя бесплатны: вознаграждение платит застройщик. Оставьте заявку или посчитайте платёж в калькуляторе ипотеки.",
+  "ctaButton": "Оставить заявку",
+  "ctaUrl": "/#contact",
+  "disclaimer": "Материал носит справочный характер и не является юридической или финансовой консультацией. Условия программ, ставки и требования банков меняются: актуальные уточняйте в банке и у застройщика.",
+  "telegramNotify": false,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/ipoteka-kalkulyator.html",
+    "/semeynaya-ipoteka-novosibirsk/",
+    "/ipoteka-bez-pervonachalnogo-vznosa-novosibirsk/",
+    "/novostroyki-novosibirsk-s-brokerom/"
+  ],
+  "indexNowKey": "046add53e1ed4ee336e66332c05929dd",
+  "previewSecret": "6230768f263b2111",
+  "theme": {
+    "accent": "var(--clr-accent)",
+    "accent-soft": "var(--clr-accent-soft)",
+    "bg": "var(--clr-bg)",
+    "surface": "var(--clr-surface)",
+    "ink": "var(--clr-accent-dark)",
+    "text": "var(--clr-text)",
+    "soft": "var(--clr-text-soft)",
+    "line": "var(--clr-line)"
+  }
+}
