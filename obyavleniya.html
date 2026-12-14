@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Готовые объявления</title>
+<style>
+body{margin:0;background:#fff;color:#16181d;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+h1{font-size:clamp(28px,7vw,42px);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px;color:#22343C}
+section{border-top:3px solid #22343C;padding:22px 0 6px;margin-top:30px}
+h2{font-size:21px;line-height:1.25;margin:0} .where{margin:0 0 6px;color:#22343C;font-weight:600}
+pre{white-space:pre-wrap;font:inherit;margin:14px 0}
+button,.btn{display:inline-block;border:0;border-radius:10px;background:#22343C;color:#fff;font:600 15px system-ui,sans-serif;padding:11px 18px;cursor:pointer;text-decoration:none;margin:0 8px 8px 0}
+img{display:block;max-width:100%;max-height:420px;border-radius:14px;margin:18px 0 10px}
+.cover{background:#22343C;color:#fff;border-radius:16px;aspect-ratio:4/3;max-width:480px;display:flex;flex-direction:column;justify-content:center;padding:0 34px;box-sizing:border-box;margin:18px 0 10px}
+.cover b{font-size:clamp(28px,7vw,40px);line-height:1.15} .cover span{margin-top:14px;font-size:18px}
+a.home{display:inline-block;margin-top:36px;color:inherit}
+</style></head><body><main>
+<h1>Готовые объявления</h1><p>Три текста по вашим трём направлениям: новостройки, кредитная история и коммерческие помещения. Разместить можно на Авито, в Яндекс Услугах и ВКонтакте.</p><img src="img/avatar.jpg" alt=""><a class="btn" href="img/avatar.jpg" download>Скачать фото</a>
+<section><p class="where">Авито, раздел «Услуги»</p><h2>Подберу квартиру в новостройке Новосибирска без комиссии</h2><pre>Подбираю жилой комплекс под бюджет и район, организую показы, веду переговоры с застройщиком и сопровождаю сделку до регистрации права.
+
+Для покупателя услуга бесплатна: комиссию платит застройщик.
+
+Напишите бюджет и район, пришлю варианты. Анжела, +7 953 808-63-63</pre><button data-c>Скопировать</button></section><section><p class="where">Яндекс Услуги</p><h2>Банк отказал в ипотеке из-за кредитной истории</h2><pre>Разберу причины отказов и составлю план восстановления кредитной истории. Дальше помогу подобрать новостройку и пройти сделку.
+
+Начнём с разбора вашей ситуации. Анжела, Новосибирск, +7 953 808-63-63</pre><button data-c>Скопировать</button></section><section><p class="where">ВКонтакте</p><h2>Помещение под бизнес в Новосибирске</h2><pre>Ищете помещение в аренду или хотите сдать своё? Веду такие сделки от поиска второй стороны до подписания договора.
+
+Напишите, какая площадь и какой район нужны. +7 953 808-63-63
+
+murzzsite.github.io/anjie-realty</pre><button data-c>Скопировать</button></section>
+<a class="home" href="./">На сайт</a>
+</main>
+<script>
+document.querySelectorAll('button[data-c]').forEach(function(b){b.onclick=function(){var s=b.closest('section');var t=s.querySelector('h2').textContent+'\n\n'+s.querySelector('pre').textContent;navigator.clipboard.writeText(t).then(function(){b.textContent='Скопировано'})}});
+</script></body></html>
