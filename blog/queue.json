@@ -1,15 +1,15 @@
 {
   "site": "https://murzzsite.github.io/anjie-realty",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "semeynaya-ipoteka-i-eskrou-schet-novostroyka",
       "title": "Семейная ипотека и эскроу-счёт при покупке новостройки: как это работает",
+      "url": "https://murzzsite.github.io/anjie-realty/blog/semeynaya-ipoteka-i-eskrou-schet-novostroyka/",
       "date": "2026-12-16"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "kak-vybrat-zastroyshchika-novostroyki-novosibirsk",
       "title": "Как выбрать застройщика новостройки в Новосибирске: что проверить до брони",
